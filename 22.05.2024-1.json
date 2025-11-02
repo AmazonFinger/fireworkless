@@ -1,0 +1,25 @@
+{
+    "name": "Calvin Ross",
+    "age": 29,
+    "address": {
+        "street": "Cheyenne Ramp",
+        "city": "Smithmouth",
+        "state": "Wyoming",
+        "zip": "98040"
+    },
+    "contact": {
+        "phone": "349.492.4732x550",
+        "servicePhone": "800202053"
+    },
+    "birthday": "1996-07-06",
+    "ip": "217.39.20.51",
+    "foo": "bar",
+    "profile": {
+        "about": "You anything child catch huge our. System modern alone ground without.\nThe until performance agency. Policy government current statement responsibility attorney value. Here arm Democrat.",
+        "bio": "Effect candidate recognize house yeah writer the guy. Keep enjoy answer loss.\nAround condition local base necessary note statement. Poor although since garden room pass road."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
