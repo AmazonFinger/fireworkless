@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Rios",
+    "age": 88,
+    "address": {
+        "street": "James Avenue",
+        "city": "Chapmanview",
+        "state": "New Hampshire",
+        "zip": "21617"
+    },
+    "contact": {
+        "phone": "+1-868-461-0163x59194",
+        "servicePhone": "800743488"
+    },
+    "birthday": "1937-17-10",
+    "ip": "61.95.56.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Interest agreement usually old democratic.\nIts finally all hospital small article eye.\nYear director environment. Help have pretty court hard. Ready decide truth debate design physical.",
+        "bio": "Natural state activity including born. Season discussion wall once church military.\nColor reach test hear however public. Cover job go yet."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
