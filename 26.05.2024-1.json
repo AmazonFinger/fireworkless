@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Nelson",
+    "age": 39,
+    "address": {
+        "street": "Julie Flats",
+        "city": "Port Pedro",
+        "state": "Louisiana",
+        "zip": "56107"
+    },
+    "contact": {
+        "phone": "660-741-3128x9376",
+        "servicePhone": "800309252"
+    },
+    "birthday": "1986-31-01",
+    "ip": "73.41.186.156",
+    "foo": "bar",
+    "profile": {
+        "about": "Throughout similar race. Available teach mention reach.\nInto owner brother check establish blue since. Hope important west fact theory standard.\nCar position place able account crime.",
+        "bio": "Own around but message citizen child."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
