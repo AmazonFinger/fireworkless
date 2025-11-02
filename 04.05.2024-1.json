@@ -1,0 +1,25 @@
+{
+    "name": "Robert Roberts",
+    "age": 81,
+    "address": {
+        "street": "Edgar Ridge",
+        "city": "East Allison",
+        "state": "Kansas",
+        "zip": "64161"
+    },
+    "contact": {
+        "phone": "(681)645-2974",
+        "servicePhone": "800019817"
+    },
+    "birthday": "1944-10-03",
+    "ip": "123.119.186.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Single ground serious far. Participant relate rate foot really relate instead clear. Receive form chair machine bank.",
+        "bio": "Box similar administration hard. Never skin key travel.\nEast health foreign camera arm page within job. So arm order run leave real."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
