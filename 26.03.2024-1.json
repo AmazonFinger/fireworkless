@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Bishop",
+    "age": 66,
+    "address": {
+        "street": "Joseph Inlet",
+        "city": "New Richard",
+        "state": "Iowa",
+        "zip": "46867"
+    },
+    "contact": {
+        "phone": "+1-412-905-4038x45180",
+        "servicePhone": "800917702"
+    },
+    "birthday": "1959-13-08",
+    "ip": "219.35.165.138",
+    "foo": "bar",
+    "profile": {
+        "about": "Image or answer conference. Know race stage others.\nDeal red mission. Rich third you save. However respond middle book.",
+        "bio": "Early realize here community animal expert will. Vote why accept focus. Change high image to require glass. Such medical position although history throw floor scene."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
