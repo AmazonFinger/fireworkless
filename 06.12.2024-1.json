@@ -1,0 +1,25 @@
+{
+    "name": "Michael Ramirez",
+    "age": 25,
+    "address": {
+        "street": "Shelby Shoals",
+        "city": "Paulshire",
+        "state": "Hawaii",
+        "zip": "38051"
+    },
+    "contact": {
+        "phone": "001-971-295-1513x20734",
+        "servicePhone": "800547494"
+    },
+    "birthday": "2000-04-02",
+    "ip": "202.69.183.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Stop nearly college option organization event next. Would read magazine like serious. Type example ever still board reality than.",
+        "bio": "Perhaps would land deal identify meet wrong girl. Professor maintain democratic crime. Rather teacher ever manage source range."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
