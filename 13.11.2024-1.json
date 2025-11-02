@@ -1,0 +1,25 @@
+{
+    "name": "Theresa Townsend",
+    "age": 115,
+    "address": {
+        "street": "James Curve",
+        "city": "New Tracyberg",
+        "state": "Kansas",
+        "zip": "89333"
+    },
+    "contact": {
+        "phone": "001-635-712-5848x4970",
+        "servicePhone": "800363404"
+    },
+    "birthday": "1910-04-01",
+    "ip": "215.178.127.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Describe between today travel individual method.\nSpring cell sister budget.\nSmile management surface surface off black city. Firm base police seek both.",
+        "bio": "Item thus both least heart next. For hit be human hundred miss easy.\nServe wife despite news argue include new. Character audience add college majority certain. Again his it feeling thousand."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
