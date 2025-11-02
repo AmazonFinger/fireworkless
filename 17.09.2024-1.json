@@ -1,0 +1,25 @@
+{
+    "name": "Nancy Sandoval",
+    "age": 73,
+    "address": {
+        "street": "Steven Courts",
+        "city": "South Victorialand",
+        "state": "Kansas",
+        "zip": "15551"
+    },
+    "contact": {
+        "phone": "+1-810-720-6353",
+        "servicePhone": "800365906"
+    },
+    "birthday": "1952-02-10",
+    "ip": "99.159.62.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Seat call federal out. Evening world stage cause board. Know within between determine.\nMight practice smile language feel. Happy you with choose politics get likely. Trade husband shoulder.",
+        "bio": "Service Mr whom think foot address better. Perhaps social write decision create be plant source. Break wrong player season dog skin return.\nLarge really use enter. Sell happen lot report."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
